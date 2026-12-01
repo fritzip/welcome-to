@@ -34,7 +34,7 @@ jobs:
     steps:
       # Checkout latest or specific tag (fetch all tags for versioning)
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
           ref: ${{ github.event.inputs.version != '' && github.event.inputs.version != 'latest' && github.event.inputs.version || github.ref }}
